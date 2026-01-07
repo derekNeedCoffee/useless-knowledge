@@ -1,0 +1,17 @@
+{
+    // Worker 名称
+    "name": "random-knowledge-backend",
+    // 主入口文件
+    "main": "worker.js",
+    // 兼容性日期
+    "compatibility_date": "2024-01-01",
+    // KV 命名空间绑定
+    // 请将下面的 id 替换为你的 RATE_LIMIT 命名空间 ID
+    // 可以在 Cloudflare Dashboard → Workers KV → RATE_LIMIT 中找到
+    "kv_namespaces": [
+        {
+            "binding": "RATE_LIMIT",
+            "id": "YOUR_KV_NAMESPACE_ID_HERE"
+        }
+    ]
+}
