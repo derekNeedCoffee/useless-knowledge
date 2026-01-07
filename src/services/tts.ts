@@ -15,6 +15,29 @@ const TTS_API_URL = 'https://random-knowledge-backend.derektaotang.workers.dev/v
 export async function synthesizeSpeech(text: string): Promise<string> {
     const reqid = Math.random().toString(36).substring(2, 15);
 
+    // Volcengine TTS has a max character limit (~500 chars)
+    // Truncate long text at sentence boundary
+    const MAX_LENGTH = 450;
+    let truncatedText = text;
+    if (text.length > MAX_LENGTH) {
+        // Find the last sentence ending before the limit
+        const cutoff = text.substring(0, MAX_LENGTH);
+        const lastPeriod = Math.max(
+            cutoff.lastIndexOf('。'),
+            cutoff.lastIndexOf('.'),
+            cutoff.lastIndexOf('！'),
+            cutoff.lastIndexOf('!'),
+            cutoff.lastIndexOf('？'),
+            cutoff.lastIndexOf('?')
+        );
+        if (lastPeriod > MAX_LENGTH * 0.5) {
+            truncatedText = text.substring(0, lastPeriod + 1);
+        } else {
+            truncatedText = cutoff + '...';
+        }
+        console.log(`[TTS] Text truncated from ${text.length} to ${truncatedText.length} chars`);
+    }
+
     const requestBody = {
         app: {
             cluster: 'volcano_tts', // appid and token will be injected by Worker
@@ -31,7 +54,7 @@ export async function synthesizeSpeech(text: string): Promise<string> {
         },
         request: {
             reqid: String(reqid),
-            text: String(text || ''),
+            text: String(truncatedText || ''),
             text_type: 'plain',
             operation: 'query',
         },

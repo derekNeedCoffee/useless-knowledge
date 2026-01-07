@@ -39,6 +39,8 @@ export default {
             return handleTTSRequest(request, env);
         } else if (url.pathname === '/v1/usage') {
             return handleUsageCheck(request, env);
+        } else if (url.pathname === '/privacy-policy' || url.pathname === '/privacy') {
+            return handlePrivacyPolicy();
         }
 
         return new Response('Not Found', { status: 404 });
@@ -211,4 +213,95 @@ async function handleUsageCheck(request, env) {
             }
         }
     );
+}
+
+function handlePrivacyPolicy() {
+    const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Random Knowledge</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 { color: #764ba2; border-bottom: 3px solid #764ba2; padding-bottom: 15px; }
+        h2 { color: #667eea; margin-top: 30px; }
+        .last-updated { color: #888; font-size: 14px; }
+        a { color: #764ba2; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Random Knowledge - Privacy Policy</h1>
+        <p class="last-updated">Last Updated: January 7, 2026</p>
+
+        <h2>1. Introduction</h2>
+        <p>Welcome to Random Knowledge. We respect your privacy and are committed to protecting your personal data.</p>
+
+        <h2>2. Information We Collect</h2>
+        <p><strong>Device Identifier:</strong> We generate a random, anonymous device identifier to prevent abuse. This ID cannot identify you.</p>
+        <p><strong>Usage Data:</strong> We track AI requests per day for rate limiting. Data is deleted after 48 hours.</p>
+        <p><strong>Local Data:</strong> Favorites are stored locally on your device only.</p>
+
+        <h2>3. Information We Do NOT Collect</h2>
+        <ul>
+            <li>Personal information (name, email, phone)</li>
+            <li>Location data</li>
+            <li>Contact lists</li>
+            <li>Photos or media</li>
+            <li>Browsing history</li>
+        </ul>
+
+        <h2>4. How We Use Information</h2>
+        <p>The anonymous device identifier is solely for preventing abuse and enforcing daily usage limits (50 requests/day).</p>
+
+        <h2>5. Third-Party Services</h2>
+        <ul>
+            <li><strong>Doubao AI (ByteDance)</strong> - Content generation</li>
+            <li><strong>Volcengine TTS</strong> - Text-to-speech</li>
+            <li><strong>Cloudflare Workers</strong> - API proxying</li>
+        </ul>
+
+        <h2>6. Data Security</h2>
+        <ul>
+            <li>All communications encrypted via HTTPS</li>
+            <li>API keys stored securely on backend servers</li>
+            <li>Usage data auto-deleted after 48 hours</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>Our app is suitable for all ages. We do not collect personal information from children.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this policy. Changes will be posted here with an updated date.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>Email: <a href="mailto:derektaotang@gmail.com">derektaotang@gmail.com</a></p>
+
+        <hr style="margin-top: 40px;">
+        <p style="text-align: center; color: #888;">© 2026 Random Knowledge. All rights reserved.</p>
+    </div>
+</body>
+</html>`;
+
+    return new Response(html, {
+        headers: {
+            'Content-Type': 'text/html; charset=utf-8',
+        },
+    });
 }

@@ -1,0 +1,472 @@
+2026-01-07 06:44:07 +0000 [MT] Initial pipeline context: <IDEDistributionProcessingPipelineContext: 0x11cd856d0; archive(resolved)="<IDEArchive: 0x119589180>", distributionTask(resolved)="2", distributionDestination(resolved)="1", distributionMethod(resolved)="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team(resolved)="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	Chain (15, self inclusive):
+	<IDEDistributionProcessingPipelineContext: 0x11cd856d0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionProcessingPipelineContext: 0x11cd885a0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x11cd87520; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195ce8f0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195cc700; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195c7f70; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195c57a0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x11c9acee0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195f8720; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195f4350; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195f37c0; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x13111c900; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="<IDEProvisioningBasicTeam: 0x11cb70ef0; teamID='EP73U6E2WX', teamName='(null)'>">
+	<IDEDistributionContext: 0x1195d4000; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="(null)">
+	<IDEDistributionContext: 0x119597f60; archive = "<IDEArchive: 0x119589180>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0x11cd294c0>", team="(null)">
+	<IDEDistributionContext: 0x12ff06bc0; archive = "<IDEArchive: 0x119589180>", distributionMethod="(null)", team="(null)">
+</IDEDistributionProcessingPipelineContext: 0x11cd856d0>
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionCreateDestRootStep
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionCopyItemStep
+2026-01-07 06:44:07 +0000 [MT] Running /usr/bin/ditto '-V' '/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app'
+2026-01-07 06:44:07 +0000  >>> Copying /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app 
+2026-01-07 06:44:07 +0000  copying file ./_CodeSignature/CodeResources ... 
+2026-01-07 06:44:07 +0000  16937 bytes for ./_CodeSignature/CodeResources
+2026-01-07 06:44:07 +0000  copying file ./SplashScreen.storyboardc/EXPO-VIEWCONTROLLER-1-view-EXPO-ContainerView.nib ... 
+2026-01-07 06:44:07 +0000  2190 bytes for ./SplashScreen.storyboardc/EXPO-VIEWCONTROLLER-1-view-EXPO-ContainerView.nib
+2026-01-07 06:44:07 +0000  copying file ./SplashScreen.storyboardc/SplashScreenViewController.nib ... 
+2026-01-07 06:44:07 +0000  1004 bytes for ./SplashScreen.storyboardc/SplashScreenViewController.nib
+copying file ./SplashScreen.storyboardc/Info.plist ... 
+2026-01-07 06:44:07 +0000  225 bytes for ./SplashScreen.storyboardc/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./AppIcon60x60@2x.png ... 
+2026-01-07 06:44:07 +0000  25314 bytes for ./AppIcon60x60@2x.png
+2026-01-07 06:44:07 +0000  copying file ./ExpoConstants_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  607 bytes for ./ExpoConstants_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./ExpoConstants_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  793 bytes for ./ExpoConstants_privacy.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  552 bytes for ./React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./React-cxxreact_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  794 bytes for ./React-cxxreact_privacy.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./TriviaFlash ... 
+2026-01-07 06:44:07 +0000  4088432 bytes for ./TriviaFlash
+2026-01-07 06:44:07 +0000  copying file ./Assets.car ... 
+2026-01-07 06:44:07 +0000  3689807 bytes for ./Assets.car
+2026-01-07 06:44:07 +0000  copying file ./AppIcon76x76@2x~ipad.png ... 
+2026-01-07 06:44:07 +0000  39409 bytes for ./AppIcon76x76@2x~ipad.png
+2026-01-07 06:44:07 +0000  copying file ./main.jsbundle ... 
+2026-01-07 06:44:07 +0000  3364304 bytes for ./main.jsbundle
+2026-01-07 06:44:07 +0000  copying file ./EXConstants.bundle/app.config ... 
+2026-01-07 06:44:07 +0000  827 bytes for ./EXConstants.bundle/app.config
+2026-01-07 06:44:07 +0000  copying file ./EXConstants.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  771 bytes for ./EXConstants.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  1283 bytes for ./PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./ExpoFileSystem_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  877 bytes for ./ExpoFileSystem_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./ExpoFileSystem_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  795 bytes for ./ExpoFileSystem_privacy.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/React.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:07 +0000  1798 bytes for ./Frameworks/React.framework/_CodeSignature/CodeResources
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/React.framework/React ... 
+2026-01-07 06:44:07 +0000  11372576 bytes for ./Frameworks/React.framework/React
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/React.framework/Info.plist ... 
+2026-01-07 06:44:07 +0000  749 bytes for ./Frameworks/React.framework/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:07 +0000  3548 bytes for ./Frameworks/ReactNativeDependencies.framework/_CodeSignature/CodeResources
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  552 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  690 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies ... 
+2026-01-07 06:44:07 +0000  1287280 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  552 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  688 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  776 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  690 bytes for ./Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/ReactNativeDependencies.framework/Info.plist ... 
+2026-01-07 06:44:07 +0000  782 bytes for ./Frameworks/ReactNativeDependencies.framework/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/hermes.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:07 +0000  1798 bytes for ./Frameworks/hermes.framework/_CodeSignature/CodeResources
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/hermes.framework/hermes ... 
+2026-01-07 06:44:07 +0000  4755616 bytes for ./Frameworks/hermes.framework/hermes
+2026-01-07 06:44:07 +0000  copying file ./Frameworks/hermes.framework/Info.plist ... 
+2026-01-07 06:44:07 +0000  859 bytes for ./Frameworks/hermes.framework/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./embedded.mobileprovision ... 
+2026-01-07 06:44:07 +0000  12062 bytes for ./embedded.mobileprovision
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@3x.png ... 
+2026-01-07 06:44:07 +0000  761 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@3x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@2x.png ... 
+2026-01-07 06:44:07 +0000  405 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@2x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@2x.png ... 
+2026-01-07 06:44:07 +0000  589 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@2x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@3x.png ... 
+2026-01-07 06:44:07 +0000  502 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@3x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon.png ... 
+2026-01-07 06:44:07 +0000  290 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@2x.png ... 
+2026-01-07 06:44:07 +0000  334 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@2x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@3x.png ... 
+2026-01-07 06:44:07 +0000  839 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@3x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon.png ... 
+2026-01-07 06:44:07 +0000  141 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon-mask.png ... 
+2026-01-07 06:44:07 +0000  653 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon-mask.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@2x.png ... 
+2026-01-07 06:44:07 +0000  201 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@2x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@3x.png ... 
+2026-01-07 06:44:07 +0000  266 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@3x.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon.png ... 
+2026-01-07 06:44:07 +0000  220 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon.png
+2026-01-07 06:44:07 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon.png ... 
+2026-01-07 06:44:07 +0000  317 bytes for ./assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon.png
+2026-01-07 06:44:07 +0000  copying file ./Info.plist ... 
+2026-01-07 06:44:07 +0000  1890 bytes for ./Info.plist
+2026-01-07 06:44:07 +0000  copying file ./Expo.plist ... 
+2026-01-07 06:44:07 +0000  132 bytes for ./Expo.plist
+2026-01-07 06:44:07 +0000  copying file ./RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  512 bytes for ./RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./RNCAsyncStorage_resources.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  799 bytes for ./RNCAsyncStorage_resources.bundle/Info.plist
+2026-01-07 06:44:07 +0000  copying file ./PkgInfo ... 
+2026-01-07 06:44:07 +0000  8 bytes for ./PkgInfo
+2026-01-07 06:44:07 +0000  copying file ./React-Core_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:07 +0000  768 bytes for ./React-Core_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:07 +0000  copying file ./React-Core_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:07 +0000  786 bytes for ./React-Core_privacy.bundle/Info.plist
+2026-01-07 06:44:07 +0000 [MT] /usr/bin/ditto exited with 0
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionEmbedProfileStep
+2026-01-07 06:44:07 +0000 [MT] Skipping profile for item: <IDEDistributionItem: 0x11c9aa3a0; bundleID='react-native.React', path='<DVTFilePath:0x1195b0680:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11dc08c40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11c9bc5f0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='react-native.React', executablePath='<DVTFilePath:0x1195b0f50:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework/React'>', hardenedRuntime='0'>'>
+2026-01-07 06:44:07 +0000 [MT] Skipping profile for item: <IDEDistributionItem: 0x1195e2a80; bundleID='third-party.ReactNativeDependencies', path='<DVTFilePath:0x11c969460:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x1195ddda0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x1195f5d90; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='third-party.ReactNativeDependencies', executablePath='<DVTFilePath:0x11c96ca30:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies'>', hardenedRuntime='0'>'>
+2026-01-07 06:44:07 +0000 [MT] Skipping profile for item: <IDEDistributionItem: 0x114ed8eb0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x11cb41360:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11cd35770; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cb56510; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x11caeb5f0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'>
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionInfoPlistStep
+2026-01-07 06:44:07 +0000 [MT] Skipping Info.plist step because item: <IDEDistributionItem: 0x11c9aa3a0; bundleID='react-native.React', path='<DVTFilePath:0x1195b0680:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11dc08c40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cb5a550; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='react-native.React', executablePath='<DVTFilePath:0x1195b0f50:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework/React'>', hardenedRuntime='0'>'> is a framework or embedded in a framework.
+2026-01-07 06:44:07 +0000 [MT] Skipping Info.plist step because item: <IDEDistributionItem: 0x1195e2a80; bundleID='third-party.ReactNativeDependencies', path='<DVTFilePath:0x11c969460:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x1195ddda0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cb5a6a0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='third-party.ReactNativeDependencies', executablePath='<DVTFilePath:0x11c96ca30:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies'>', hardenedRuntime='0'>'> is a framework or embedded in a framework.
+2026-01-07 06:44:07 +0000 [MT] Skipping Info.plist step because item: <IDEDistributionItem: 0x114ed8eb0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x11cb41360:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11cd35770; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cb5a9f0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x11caeb5f0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'> is a framework or embedded in a framework.
+2026-01-07 06:44:07 +0000 [MT] Skipping setting DTXcodeBuildDistribution because toolsBuildVersionName was nil.
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionItemRemovalStep
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionAppThinningPlistStep
+2026-01-07 06:44:07 +0000 [MT] Skipping step: IDEDistributionAppThinningPlistStep because it said so
+2026-01-07 06:44:07 +0000 [MT] Processing step: IDEDistributionSymbolsStep
+2026-01-07 06:44:08 +0000 [MT] Writing /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Symbols/7E725A74-1A23-379C-9954-C781B3D3B4CC.symbols
+2026-01-07 06:44:08 +0000 [MT] Upload Symbols Failed
+2026-01-07 06:44:08 +0000 [MT] Upload Symbols Failed
+2026-01-07 06:44:08 +0000 [MT] Upload Symbols Failed
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionCopyAppleProvidedContentStep
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionAppThinningStep
+2026-01-07 06:44:08 +0000 [MT] Skipping step: IDEDistributionAppThinningStep because it said so
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionArchThinningStep
+2026-01-07 06:44:08 +0000 [MT] Item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Archs to thin for item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework are ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/React.framework/React' '-verify_arch' 'arm64e'
+2026-01-07 06:44:08 +0000 [MT] /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2026-01-07 06:44:08 +0000 [MT] Skipping architecture thinning for item "React" because arch "arm64e" wasn't found
+2026-01-07 06:44:08 +0000 [MT] Item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Archs to thin for item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework are ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies' '-verify_arch' 'arm64e'
+2026-01-07 06:44:08 +0000 [MT] /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2026-01-07 06:44:08 +0000 [MT] Skipping architecture thinning for item "ReactNativeDependencies" because arch "arm64e" wasn't found
+2026-01-07 06:44:08 +0000 [MT] Item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Archs to thin for item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework are ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/hermes.framework/hermes' '-verify_arch' 'arm64e'
+2026-01-07 06:44:08 +0000 [MT] /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2026-01-07 06:44:08 +0000 [MT] Skipping architecture thinning for item "hermes" because arch "arm64e" wasn't found
+2026-01-07 06:44:08 +0000 [MT] Item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Archs to thin for item /Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app are ["arm64e"]
+2026-01-07 06:44:08 +0000 [MT] Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/TriviaFlash' '-verify_arch' 'arm64e'
+2026-01-07 06:44:08 +0000 [MT] /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2026-01-07 06:44:08 +0000 [MT] Skipping architecture thinning for item "TriviaFlash" because arch "arm64e" wasn't found
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionODRStep
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionStripXattrsStep
+2026-01-07 06:44:08 +0000 [MT] Skipping stripping extended attributes because the codesign step will strip them.
+2026-01-07 06:44:08 +0000 [MT] Skipping stripping extended attributes because the codesign step will strip them.
+2026-01-07 06:44:08 +0000 [MT] Skipping stripping extended attributes because the codesign step will strip them.
+2026-01-07 06:44:08 +0000 [MT] Skipping stripping extended attributes because the codesign step will strip them.
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionCodesignStep
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11c9aa3a0; bundleID='react-native.React', path='<DVTFilePath:0x1195b0680:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11dc08c40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd8ffb0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='react-native.React', executablePath='<DVTFilePath:0x1195b0f50:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework/React'>', hardenedRuntime='0'>'>: {
+}
+2026-01-07 06:44:08 +0000 [MT] Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11c9aa3a0; bundleID='react-native.React', path='<DVTFilePath:0x1195b0680:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11dc08c40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd95be0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='react-native.React', executablePath='<DVTFilePath:0x1195b0f50:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework/React'>', hardenedRuntime='0'>'> are: {
+}
+2026-01-07 06:44:08 +0000 [MT] Writing entitlements for <IDEDistributionItem: 0x11c9aa3a0; bundleID='react-native.React', path='<DVTFilePath:0x1195b0680:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11dc08c40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd96320; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='react-native.React', executablePath='<DVTFilePath:0x1195b0f50:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/React.framework/React'>', hardenedRuntime='0'>'> to: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~9DyVes
+2026-01-07 06:44:08 +0000 [MT] invoking codesign: <NSConcreteTask: 0x11cb59610; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    560CED3A028681A93D79F1CB134C83BF71503AC3,
+    "--entitlements",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~9DyVes",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/React.framework"
+)'>
+2026-01-07 06:44:08 +0000 [MT] codesign output: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/React.framework: replacing existing signature
+/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/React.framework: signed bundle with Mach-O thin (arm64) [react-native.React]
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x1195e2a80; bundleID='third-party.ReactNativeDependencies', path='<DVTFilePath:0x11c969460:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x1195ddda0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11c9a4040; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='third-party.ReactNativeDependencies', executablePath='<DVTFilePath:0x11c96ca30:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies'>', hardenedRuntime='0'>'>: {
+}
+2026-01-07 06:44:08 +0000 [MT] Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x1195e2a80; bundleID='third-party.ReactNativeDependencies', path='<DVTFilePath:0x11c969460:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x1195ddda0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11c9b5460; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='third-party.ReactNativeDependencies', executablePath='<DVTFilePath:0x11c96ca30:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies'>', hardenedRuntime='0'>'> are: {
+}
+2026-01-07 06:44:08 +0000 [MT] Writing entitlements for <IDEDistributionItem: 0x1195e2a80; bundleID='third-party.ReactNativeDependencies', path='<DVTFilePath:0x11c969460:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x1195ddda0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd93a50; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='third-party.ReactNativeDependencies', executablePath='<DVTFilePath:0x11c96ca30:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies'>', hardenedRuntime='0'>'> to: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~qtueMD
+2026-01-07 06:44:08 +0000 [MT] invoking codesign: <NSConcreteTask: 0x11cd92830; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    560CED3A028681A93D79F1CB134C83BF71503AC3,
+    "--entitlements",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~qtueMD",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework"
+)'>
+2026-01-07 06:44:08 +0000 [MT] codesign output: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework: replacing existing signature
+/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework: signed bundle with Mach-O thin (arm64) [third-party.ReactNativeDependencies]
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x114ed8eb0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x11cb41360:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11cd35770; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd90740; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x11caeb5f0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'>: {
+}
+2026-01-07 06:44:08 +0000 [MT] Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x114ed8eb0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x11cb41360:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11cd35770; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x1195c93e0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x11caeb5f0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'> are: {
+}
+2026-01-07 06:44:08 +0000 [MT] Writing entitlements for <IDEDistributionItem: 0x114ed8eb0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x11cb41360:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11cd35770; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x1195ffcc0; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='(null)', teamID='EP73U6E2WX', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x11caeb5f0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'> to: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~MfGEOI
+2026-01-07 06:44:08 +0000 [MT] invoking codesign: <NSConcreteTask: 0x1221c3110; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    560CED3A028681A93D79F1CB134C83BF71503AC3,
+    "--entitlements",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~MfGEOI",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/hermes.framework"
+)'>
+2026-01-07 06:44:08 +0000 [MT] codesign output: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/hermes.framework: replacing existing signature
+/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/hermes.framework: signed bundle with Mach-O thin (arm64) [dev.hermesengine.iphoneos]
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11cd484f0; bundleID='com.taotang.triviaflash', path='<DVTFilePath:0x119589e70:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c9a9f80; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd91220; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='{
+    "application-identifier" = "EP73U6E2WX.com.taotang.triviaflash";
+    "beta-reports-active" = 1;
+    "com.apple.developer.team-identifier" = EP73U6E2WX;
+    "get-task-allow" = 0;
+}', teamID='EP73U6E2WX', identifier='com.taotang.triviaflash', executablePath='<DVTFilePath:0x11cd0d6b0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/TriviaFlash'>', hardenedRuntime='0'>'>: {
+    "application-identifier" = "EP73U6E2WX.com.taotang.triviaflash";
+    "beta-reports-active" = 1;
+    "com.apple.developer.team-identifier" = EP73U6E2WX;
+    "get-task-allow" = 0;
+}
+2026-01-07 06:44:08 +0000 [MT] Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2026-01-07 06:44:08 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11cd484f0; bundleID='com.taotang.triviaflash', path='<DVTFilePath:0x119589e70:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c9a9f80; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cbd6e50; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='{
+    "application-identifier" = "EP73U6E2WX.com.taotang.triviaflash";
+    "beta-reports-active" = 1;
+    "com.apple.developer.team-identifier" = EP73U6E2WX;
+    "get-task-allow" = 0;
+}', teamID='EP73U6E2WX', identifier='com.taotang.triviaflash', executablePath='<DVTFilePath:0x11cd0d6b0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/TriviaFlash'>', hardenedRuntime='0'>'> are: {
+    "application-identifier" = "EP73U6E2WX.com.taotang.triviaflash";
+    "beta-reports-active" = 1;
+    "com.apple.developer.team-identifier" = EP73U6E2WX;
+    "get-task-allow" = 0;
+}
+2026-01-07 06:44:08 +0000 [MT] Writing entitlements for <IDEDistributionItem: 0x11cd484f0; bundleID='com.taotang.triviaflash', path='<DVTFilePath:0x119589e70:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c9a9f80; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cbda290; name='Apple Distribution: BaiMiao Xu (EP73U6E2WX)', hash='560CED3A028681A93D79F1CB134C83BF71503AC3', serialNumber='9C3B74A9CD5B5B74CF4B84D34096360', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-07-02 03:15:50 +0000''>', entitlements='{
+    "application-identifier" = "EP73U6E2WX.com.taotang.triviaflash";
+    "beta-reports-active" = 1;
+    "com.apple.developer.team-identifier" = EP73U6E2WX;
+    "get-task-allow" = 0;
+}', teamID='EP73U6E2WX', identifier='com.taotang.triviaflash', executablePath='<DVTFilePath:0x11cd0d6b0:'/Users/tao/Projects/random-knowledge/build/TriviaFlash.xcarchive/Products/Applications/TriviaFlash.app/TriviaFlash'>', hardenedRuntime='0'>'> to: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~mYM2tV
+2026-01-07 06:44:08 +0000 [MT] invoking codesign: <NSConcreteTask: 0x11cbdda40; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    560CED3A028681A93D79F1CB134C83BF71503AC3,
+    "--entitlements",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/entitlements~~~mYM2tV",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app"
+)'>
+2026-01-07 06:44:08 +0000 [MT] codesign output: /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app: replacing existing signature
+/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app: signed app bundle with Mach-O thin (arm64) [com.taotang.triviaflash]
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionZipODRItemStep
+2026-01-07 06:44:08 +0000 [MT] Skipping step: IDEDistributionZipODRItemStep because it said so
+2026-01-07 06:44:08 +0000 [MT] Skipping step: IDEDistributionZipODRItemStep because it said so
+2026-01-07 06:44:08 +0000 [MT] Skipping step: IDEDistributionZipODRItemStep because it said so
+2026-01-07 06:44:08 +0000 [MT] Skipping step: IDEDistributionZipODRItemStep because it said so
+2026-01-07 06:44:08 +0000 [MT] Processing step: IDEDistributionCreateIPAStep
+2026-01-07 06:44:08 +0000 [MT] Running /usr/bin/rsync '-8aPhhE' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Symbols' '--link-dest' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root'
+2026-01-07 06:44:08 +0000  Symbols/
+._Symbols
+            163 170%    2.77MB/s   00:00:00 (xfer#1, to-check=0/4)
+2026-01-07 06:44:08 +0000  Symbols/7E725A74-1A23-379C-9954-C781B3D3B4CC.symbols
+Symbols/._7E725A74-1A23-379C-9954-C781B3D3B4CC.symbols
+            163   0%  433.82KB/s   00:00:00 (xfer#2, to-check=2/4)
+2026-01-07 06:44:08 +0000 [MT] /usr/bin/rsync exited with 0
+2026-01-07 06:44:08 +0000 [MT] Running /usr/bin/ditto '-V' '-c' '-k' '--norsrc' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root' '/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Packages/TriviaFlash.ipa'
+2026-01-07 06:44:08 +0000  >>> Copying /var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root 
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:08 +0000  16937 bytes for ./Payload/TriviaFlash.app/_CodeSignature/CodeResources
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/SplashScreen.storyboardc/EXPO-VIEWCONTROLLER-1-view-EXPO-ContainerView.nib ... 
+2026-01-07 06:44:08 +0000  2190 bytes for ./Payload/TriviaFlash.app/SplashScreen.storyboardc/EXPO-VIEWCONTROLLER-1-view-EXPO-ContainerView.nib
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/SplashScreen.storyboardc/SplashScreenViewController.nib ... 
+2026-01-07 06:44:08 +0000  1004 bytes for ./Payload/TriviaFlash.app/SplashScreen.storyboardc/SplashScreenViewController.nib
+copying file ./Payload/TriviaFlash.app/SplashScreen.storyboardc/Info.plist ... 
+2026-01-07 06:44:08 +0000  225 bytes for ./Payload/TriviaFlash.app/SplashScreen.storyboardc/Info.plist
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/AppIcon60x60@2x.png ... 
+2026-01-07 06:44:08 +0000  25314 bytes for ./Payload/TriviaFlash.app/AppIcon60x60@2x.png
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/ExpoConstants_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:08 +0000  607 bytes for ./Payload/TriviaFlash.app/ExpoConstants_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/ExpoConstants_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:08 +0000  793 bytes for ./Payload/TriviaFlash.app/ExpoConstants_privacy.bundle/Info.plist
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:08 +0000  552 bytes for ./Payload/TriviaFlash.app/React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/React-cxxreact_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:08 +0000  794 bytes for ./Payload/TriviaFlash.app/React-cxxreact_privacy.bundle/Info.plist
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/TriviaFlash ... 
+2026-01-07 06:44:08 +0000  4088432 bytes for ./Payload/TriviaFlash.app/TriviaFlash
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/Assets.car ... 
+2026-01-07 06:44:08 +0000  3689807 bytes for ./Payload/TriviaFlash.app/Assets.car
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/AppIcon76x76@2x~ipad.png ... 
+2026-01-07 06:44:08 +0000  39409 bytes for ./Payload/TriviaFlash.app/AppIcon76x76@2x~ipad.png
+copying file ./Payload/TriviaFlash.app/main.jsbundle ... 
+2026-01-07 06:44:08 +0000  3364304 bytes for ./Payload/TriviaFlash.app/main.jsbundle
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/EXConstants.bundle/app.config ... 
+827 bytes for ./Payload/TriviaFlash.app/EXConstants.bundle/app.config
+copying file ./Payload/TriviaFlash.app/EXConstants.bundle/Info.plist ... 
+771 bytes for ./Payload/TriviaFlash.app/EXConstants.bundle/Info.plist
+copying file ./Payload/TriviaFlash.app/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:08 +0000  1283 bytes for ./Payload/TriviaFlash.app/PrivacyInfo.xcprivacy
+copying file ./Payload/TriviaFlash.app/ExpoFileSystem_privacy.bundle/PrivacyInfo.xcprivacy ... 
+877 bytes for ./Payload/TriviaFlash.app/ExpoFileSystem_privacy.bundle/PrivacyInfo.xcprivacy
+copying file ./Payload/TriviaFlash.app/ExpoFileSystem_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:08 +0000  795 bytes for ./Payload/TriviaFlash.app/ExpoFileSystem_privacy.bundle/Info.plist
+2026-01-07 06:44:08 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/React.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:08 +0000  1798 bytes for ./Payload/TriviaFlash.app/Frameworks/React.framework/_CodeSignature/CodeResources
+copying file ./Payload/TriviaFlash.app/Frameworks/React.framework/React ... 
+2026-01-07 06:44:09 +0000  11372576 bytes for ./Payload/TriviaFlash.app/Frameworks/React.framework/React
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/React.framework/Info.plist ... 
+2026-01-07 06:44:09 +0000  749 bytes for ./Payload/TriviaFlash.app/Frameworks/React.framework/Info.plist
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:09 +0000  3548 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/_CodeSignature/CodeResources
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:09 +0000  552 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/Info.plist ... 
+2026-01-07 06:44:09 +0000  690 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/Info.plist
+copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies ... 
+2026-01-07 06:44:09 +0000  1287280 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/PrivacyInfo.xcprivacy ... 
+552 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/Info.plist ... 
+688 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/Info.plist
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:09 +0000  776 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/PrivacyInfo.xcprivacy
+copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/Info.plist ... 
+2026-01-07 06:44:09 +0000  690 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/Info.plist
+copying file ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/Info.plist ... 
+2026-01-07 06:44:09 +0000  782 bytes for ./Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework/Info.plist
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/hermes.framework/_CodeSignature/CodeResources ... 
+2026-01-07 06:44:09 +0000  1798 bytes for ./Payload/TriviaFlash.app/Frameworks/hermes.framework/_CodeSignature/CodeResources
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/hermes.framework/hermes ... 
+2026-01-07 06:44:09 +0000  4755616 bytes for ./Payload/TriviaFlash.app/Frameworks/hermes.framework/hermes
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Frameworks/hermes.framework/Info.plist ... 
+859 bytes for ./Payload/TriviaFlash.app/Frameworks/hermes.framework/Info.plist
+copying file ./Payload/TriviaFlash.app/embedded.mobileprovision ... 
+2026-01-07 06:44:09 +0000  12062 bytes for ./Payload/TriviaFlash.app/embedded.mobileprovision
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@3x.png ... 
+2026-01-07 06:44:09 +0000  761 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@3x.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@2x.png ... 
+2026-01-07 06:44:09 +0000  405 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon@2x.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@2x.png ... 
+2026-01-07 06:44:09 +0000  589 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@2x.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@3x.png ... 
+2026-01-07 06:44:09 +0000  502 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@3x.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon.png ... 
+2026-01-07 06:44:09 +0000  290 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@2x.png ... 
+2026-01-07 06:44:09 +0000  334 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon@2x.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@3x.png ... 
+2026-01-07 06:44:09 +0000  839 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon@3x.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon.png ... 
+2026-01-07 06:44:09 +0000  141 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon.png
+copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon-mask.png ... 
+653 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/back-icon-mask.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@2x.png ... 
+201 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@2x.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@3x.png ... 
+266 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/close-icon@3x.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon.png ... 
+220 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/clear-icon.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon.png ... 
+2026-01-07 06:44:09 +0000  317 bytes for ./Payload/TriviaFlash.app/assets/node_modules/@react-navigation/elements/lib/module/assets/search-icon.png
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Info.plist ... 
+2026-01-07 06:44:09 +0000  1890 bytes for ./Payload/TriviaFlash.app/Info.plist
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/Expo.plist ... 
+2026-01-07 06:44:09 +0000  132 bytes for ./Payload/TriviaFlash.app/Expo.plist
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy ... 
+512 bytes for ./Payload/TriviaFlash.app/RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/RNCAsyncStorage_resources.bundle/Info.plist ... 
+2026-01-07 06:44:09 +0000  799 bytes for ./Payload/TriviaFlash.app/RNCAsyncStorage_resources.bundle/Info.plist
+copying file ./Payload/TriviaFlash.app/PkgInfo ... 
+8 bytes for ./Payload/TriviaFlash.app/PkgInfo
+2026-01-07 06:44:09 +0000  copying file ./Payload/TriviaFlash.app/React-Core_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2026-01-07 06:44:09 +0000  768 bytes for ./Payload/TriviaFlash.app/React-Core_privacy.bundle/PrivacyInfo.xcprivacy
+copying file ./Payload/TriviaFlash.app/React-Core_privacy.bundle/Info.plist ... 
+2026-01-07 06:44:09 +0000  786 bytes for ./Payload/TriviaFlash.app/React-Core_privacy.bundle/Info.plist
+2026-01-07 06:44:09 +0000  copying file ./Symbols/7E725A74-1A23-379C-9954-C781B3D3B4CC.symbols ... 
+2026-01-07 06:44:09 +0000  16499764 bytes for ./Symbols/7E725A74-1A23-379C-9954-C781B3D3B4CC.symbols
+2026-01-07 06:44:09 +0000 [MT] /usr/bin/ditto exited with 0
+2026-01-07 06:44:09 +0000 [MT] Processing step: IDEDistributionAppStoreInformationStep
+2026-01-07 06:44:09 +0000 [MT] Skipping step: IDEDistributionAppStoreInformationStep because it said so
+2026-01-07 06:44:09 +0000 [MT] Processing step: IDEDistributionGenerateProcessedDistributionItems
+2026-01-07 06:44:09 +0000 [MT] IDEDistributionItem init <DVTFilePath:0x11cae3b10:'/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/hermes.framework'>
+2026-01-07 06:44:09 +0000 [MT] IDEDistributionItem init <DVTFilePath:0x1195c9910:'/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/React.framework'>
+2026-01-07 06:44:09 +0000 [MT] IDEDistributionItem init <DVTFilePath:0x11cb79db0:'/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app/Frameworks/ReactNativeDependencies.framework'>
+2026-01-07 06:44:09 +0000 [MT] IDEDistributionItem init <DVTFilePath:0x11cd896d0:'/var/folders/nn/98n813t503x1tvgkks5y1wb00000gn/T/XcodeDistPipeline.~~~RUIQcL/Root/Payload/TriviaFlash.app'>
+2026-01-07 06:44:09 +0000 [MT] Processing step: IDEDistributionCreateManifestStep
+2026-01-07 06:44:09 +0000 [MT] Skipping step: IDEDistributionCreateManifestStep because it said so

@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "random-knowledge",
+    "name": "TriviaFlash",
     "slug": "random-knowledge",
-    "scheme": "random-knowledge",
-    "version": "1.0.0",
+    "scheme": "triviaflash",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -11,19 +11,24 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#020617"
+      "backgroundColor": "#667eea"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.taotang.triviaflash",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "2"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#020617"
+        "backgroundColor": "#667eea"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.derektaotang.randomknowledge"
+      "package": "com.taotang.triviaflash"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -32,6 +37,7 @@
       "eas": {
         "projectId": "a06812f6-3248-4c9e-a17a-d45b77c2f71a"
       }
-    }
+    },
+    "owner": "derektaotang"
   }
 }
